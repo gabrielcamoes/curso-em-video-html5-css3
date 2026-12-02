@@ -6,11 +6,19 @@
     <title>Exemplo 04</title>
     <style>
         div#fora {
+            position: relative;
             height: 96vh;
             background-color: #BD7DF5;
         }
 
         div#dentro {
+            position: absolute;
+
+            left: 50%;
+            top: 50%;
+
+            transform: translate(-50%, -50%);
+
             height: 200px;
             width: 300px;
             background-color: #F5FF40;
